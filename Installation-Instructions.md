@@ -185,26 +185,26 @@ npm run migrate:cities
 
 **Step 1: Clone Frontend Repository**
 Set up the React web application:
-42. Navigate to web directory:
+35. Navigate to web directory:
 cd /var/www
-43. Clone frontend repository:
+36. Clone frontend repository:
 git clone https://github.com/your-org/kusel-frontend.git cd kusel-frontend
-44. Install dependencies:
+37. Install dependencies:
 npm install
 
 **Step 2: Configure Environment**
 Create production environment configuration:
-45. Create .env.production file:
+38. Create .env.production file:
 nano .env.production
-46. Add configuration:
+39. Add configuration:
 REACT_APP_API_URL=https://api.kusel-platform.de REACT_APP_ENV=production
 REACT_APP_DEEPL_ENABLED=true
 
 **Step 3: Build for Production**
 Create optimized production build:
-47. Run production build:
+40. Run production build:
 npm run build
-48. The optimized files will be in the 'build' directory
+41. The optimized files will be in the 'build' directory
 
 
 ### Mobile Application Installation:-
@@ -213,9 +213,9 @@ npm run build
 
 **Step 1: Install Flutter SDK**
 Install Flutter on your development machine (macOS, Linux, or Windows):
-53. Download Flutter SDK 3.6.1 or higher from https://flutter.dev
-54. Extract and add to PATH
-55. Run Flutter doctor to verify installation:
+42. Download Flutter SDK 3.6.1 or higher from https://flutter.dev
+43. Extract and add to PATH
+44. Run Flutter doctor to verify installation:
 flutter doctor
 
 **Step 2: Clone Mobile Repository**
@@ -225,20 +225,20 @@ git clone https://github.com/your-org/kusel-mobile.git cd kusel-mobile
 flutter pub get
 
 **Step 3: Configure API Endpoints**
-58. Edit lib/core/config.dart with production API URL
-59. Update any hardcoded endpoints to point to production backend
+45. Edit lib/core/config.dart with production API URL
+46. Update any hardcoded endpoints to point to production backend
 Building for Production
 **Android Build**
-60. Generate release APK:
+47. Generate release APK:
 flutter build apk --release
-61. Or generate App Bundle for Play Store:
+48. Or generate App Bundle for Play Store:
 flutter build appbundle --release
-62. Find build in: build/app/outputs/
+49. Find build in: build/app/outputs/
 **iOS Build (macOS only)**
-63. Open Xcode:
+50. Open Xcode:
 open ios/Runner.xcworkspace
-64. Configure signing and provisioning
-65. Build for release:
+51. Configure signing and provisioning
+52. Build for release:
 flutter build ios --release
 
 
